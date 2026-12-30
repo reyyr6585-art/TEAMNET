@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="TEAMNET — Connect with our community on WhatsApp and Discord.">
+  <title>TEAMNET — Community Network</title>
+  <style>
+    :root{--bg:#090711;--panel:#151121;--purple:#9b5cff;--pink:#d16bff;--muted:#aaa2bd;--white:#f8f5ff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#281344 0%,#100b1d 38%,var(--bg) 76%);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;display:flex;flex-direction:column}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(181,120,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(181,120,255,.08) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+    .wrap{width:min(100% - 36px,980px);margin:auto;position:relative;z-index:1}
+    header{height:84px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px}
+    .logo{height:42px;width:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#a855f7,#5520a6);box-shadow:0 0 28px #9b5cff55;font-size:23px}
+    .status{font-size:11px;letter-spacing:1.4px;color:#d9c7ff;border:1px solid #8b5cf655;border-radius:99px;padding:8px 12px;background:#8b5cf611}
+    main{flex:1;display:grid;place-items:center;padding:44px 0 70px}
+    .hero{text-align:center;max-width:760px;margin:0 auto 38px}
+    .eyebrow{color:#c79aff;font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+    h1{font-size:clamp(42px,9vw,82px);line-height:.98;letter-spacing:-4px;margin:17px 0;background:linear-gradient(100deg,#fff 15%,#d6a7ff 52%,#a45cff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);font-size:clamp(15px,2vw,18px);line-height:1.7;max-width:560px;margin:0 auto}
+    .glow{height:1px;width:min(440px,80%);margin:30px auto;background:linear-gradient(90deg,transparent,#a855f7,transparent);box-shadow:0 0 18px #a855f7}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:700px;margin:auto}
+    .card{background:linear-gradient(145deg,#1c1530dd,#100d1bdd);border:1px solid #a879e52b;border-radius:22px;padding:26px;text-align:left;box-shadow:0 18px 60px #0005;transition:transform .25s,border-color .25s}
+    .card:hover{transform:translateY(-5px);border-color:#b77bff99}
+    .icon{height:52px;width:52px;border-radius:16px;display:grid;place-items:center;font-size:25px;margin-bottom:20px}
+    .wa .icon{background:#25d36620;color:#43e889}.dc .icon{background:#7289da24;color:#9baeff}
+    h2{font-size:19px;margin:0 0 8px}.card p{color:var(--muted);font-size:13px;line-height:1.6;min-height:42px;margin:0 0 22px}
+    .btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:14px 16px;border-radius:12px;text-decoration:none;color:white;font-size:13px;font-weight:850;letter-spacing:.7px;transition:filter .2s,transform .2s}
+    .btn:hover{filter:brightness(1.13);transform:scale(1.015)}
+    .wa .btn{background:linear-gradient(100deg,#168e4c,#22c568)}.dc .btn{background:linear-gradient(100deg,#5865d9,#8872f5)}
+    footer{text-align:center;color:#776d8b;font-size:11px;letter-spacing:1px;padding:22px 0 28px}
+    @media(max-width:620px){header{height:72px}.cards{grid-template-columns:1fr;max-width:390px}.card p{min-height:0}main{padding-top:30px}h1{letter-spacing:-2px}.hero{margin-bottom:28px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><div class="logo">T</div><span>TEAMNET</span></div>
+      <div class="status">● COMMUNITY ONLINE</div>
+    </header>
+    <main>
+      <div>
+        <section class="hero">
+          <div class="eyebrow">WELCOME TO OUR NETWORK</div>
+          <h1>WELCOME TO<br>TEAMNET</h1>
+          <p>Satu tempat untuk terhubung, berbagi, dan berkembang bersama komunitas TEAMNET. Pilih platform favoritmu dan bergabung sekarang.</p>
+          <div class="glow"></div>
+        </section>
+        <section class="cards" aria-label="Join TEAMNET">
+          <article class="card wa">
+            <div class="icon" aria-hidden="true">✆</div>
+            <h2>WhatsApp Group</h2>
+            <p>Bergabung ke grup WhatsApp TEAMNET dan terhubung langsung dengan anggota komunitas.</p>
+            <a class="btn" href="https://chat.whatsapp.com/BFtb0SxuxJA1mOFoEko2Us?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">JOIN WHATSAPP <span>↗</span></a>
+          </article>
+          <article class="card dc">
+            <div class="icon" aria-hidden="true">◈</div>
+            <h2>Discord Server</h2>
+            <p>Masuk ke server Discord TEAMNET untuk ngobrol dan membangun koneksi bersama.</p>
+            <a class="btn" href="https://discord.gg/tZf6uy9vc" target="_blank" rel="noopener noreferrer">JOIN DISCORD <span>↗</span></a>
+          </article>
+        </section>
+      </div>
+    </main>
+    <footer>© 2026 TEAMNET.COM &nbsp;·&nbsp; COMMUNITY NETWORK</footer>
+  </div>
+</body>
+</html>
